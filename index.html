@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bullet Game Store</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial;margin:0;background:#0f172a;color:white}
+header{background:#020617;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+.logo{font-size:22px;font-weight:bold}
+nav a{margin:0 10px;color:#cbd5f5;text-decoration:none;font-weight:600}
+nav a:hover{color:white}
+.search{padding:8px;border-radius:6px;border:none;width:200px}
+.hero{padding:60px 20px;text-align:center;background:linear-gradient(90deg,#0f172a,#1e293b)}
+.hero h1{font-size:42px;margin-bottom:10px}
+.hero p{opacity:0.8}
+.section{padding:40px 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:#1e293b;border-radius:12px;padding:15px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.4);transition:0.2s}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;border-radius:10px}
+.card h3{margin:10px 0}
+.price{color:#22c55e;font-weight:bold;margin-bottom:10px}
+.btn{display:inline-block;padding:10px 16px;background:#22c55e;border-radius:8px;color:black;text-decoration:none;font-weight:bold}
+.btn.secondary{background:#3b82f6;color:white}
+.categories{display:flex;gap:10px;flex-wrap:wrap}
+.cat{background:#1e293b;padding:8px 14px;border-radius:20px}
+footer{background:#020617;padding:40px 20px;margin-top:30px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.newsletter input{padding:10px;border:none;border-radius:6px;width:70%}
+.newsletter button{padding:10px;border:none;border-radius:6px;background:#22c55e;font-weight:bold;margin-left:5px}
+.review{background:#1e293b;padding:15px;border-radius:10px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🎮 Bullet Game Store</div>
+<nav>
+<a href="#">Trang chủ</a>
+<a href="#games">Game</a>
+<a href="#categories">Thể loại</a>
+<a href="#reviews">Đánh giá</a>
+<a href="#contact">Liên hệ</a>
+</nav>
+<input class="search" placeholder="Tìm game...">
+</header>
+
+<section class="hero">
+<h1>Kho Game Bom Tấn</h1>
+<p>Steam | Offline | Online | Giá tốt</p>
+<a class="btn" href="#games">Xem Game</a>
+</section>
+
+<section class="section" id="categories">
+<h2>Thể loại game</h2>
+<div class="categories">
+<div class="cat">Open World</div>
+<div class="cat">Horror</div>
+<div class="cat">Action</div>
+<div class="cat">Adventure</div>
+<div class="cat">RPG</div>
+<div class="cat">Survival</div>
+</div>
+</section>
+
+<section class="section" id="games">
+<h2>Game nổi bật</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg">
+<h3>Red Dead Redemption 2</h3>
+<div class="price">40.000đ</div>
+<a class="btn" href="#">Mua Game</a>
+<a class="btn secondary" href="#">Chi tiết</a>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png">
+<h3>GTA V</h3>
+<div class="price">199.000đ</div>
+<a class="btn" href="#">Mua Game</a>
+<a class="btn secondary" href="#">Chi tiết</a>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg">
+<h3>God of War</h3>
+<div class="price">60.000đ</div>
+<a class="btn" href="#">Mua Game</a>
+<a class="btn secondary" href="#">Chi tiết</a>
+</div>
+
+<div class="card">
+<img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1772587704"
+<h3>Resident Evil 9 Requiem</h3>
+<div class="price">90.000đ</div>
+<a class="btn" href="#">Mua Game</a>
+<a class="btn secondary" href="#">Chi tiết</a>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="reviews">
+<h2>Đánh giá khách hàng</h2>
+<div class="grid">
+<div class="review">Game đúng mô tả, giao nhanh.</div>
+<div class="review">Giá rẻ hơn Steam nhiều.</div>
+<div class="review">Shop hỗ trợ nhiệt tình.</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Liên hệ</h2>
+<p>Facebook: Bullet Game Store</p>
+<p>Zalo: 0123 456 789</p>
+</section>
+
+<footer>
+<div class="footer-grid">
+<div>
+<h3>Bullet Game Store</h3>
+<p>Bán game bản quyền và game offline.</p>
+</div>
+
+<div>
+<h3>Trang</h3>
+<p>Trang chủ</p>
+<p>Game</p>
+<p>Liên hệ</p>
+</div>
+
+<div class="newsletter">
+<h3>Nhận thông báo game mới</h3>
+<input placeholder="Email">
+<button>Đăng ký</button>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
